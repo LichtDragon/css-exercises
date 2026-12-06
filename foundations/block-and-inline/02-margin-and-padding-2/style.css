@@ -4,17 +4,48 @@ body {
 }
 
 .card {
-  width: 400px;
+  width: 1250px;
   background: white;
-  margin: 16px auto;
+  margin: 20px auto;
+  box-sizing:border-box;
+  padding-top: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-bottom: 10px;
 }
 
 .title,
 .content,
 .button-container {
   background: dodgerblue;
+  font-size: 50px;
 }
 
 button {
   background: white;
+  display:inline-block;
+  margin-right: 100%;
+  width: 300px;
+  margin-left: -80px;
+  font-size:30px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.title{
+  padding: 10px;
+  
+}
+
+.content{
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-right: 10px;
+  padding-left: 10px;
+  
+}
+
+.button-container{
+  margin: 20px 0px 10px 0px;
+  padding: 10px 500px 20px 500px;
 }
